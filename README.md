@@ -49,6 +49,11 @@ bash tools/i18n.sh <command> [arguments]
 | `missing <lang>` | List the empty values with their French and English references, as JSON |
 | `merge <lang> <file>` | Write a translated `missing` list back into the file |
 | `sync <gge-key> <local-key>` | Pull a GGE in-game string into all language files |
+| `sheet <lang> <start> <count>` | French, English and `<lang>` side by side as JSON lines, with where each key is used (`ctx`) |
+| `context <key>...` | Where a key is shown in the frontend: file and line, the attribute or element it fills, the source line, the keys next to it. `--unused` lists the keys no file names. Uses  `I18N_FRONTEND_SRC` pointing at its `gge-tracker-frontend/src/app` path |
+| `batch <lang> [--base <ref>]` | Write `.review/<lang>.batch.jsonl`: the keys new or changed in `fr.json` since `<ref>` (default `HEAD`), locked ones left out, with a one-line context and lint flags; and `.review/<lang>.glossary.md` from the previous review notes |
+| `lint <lang> [key...]` | Flag glossary terms, register and typography the locale should not use (`tools/data/review-rules.json`) |
+| `apply <lang> <edits.json>` | Write reviewed values back; refuses locked keys, placeholder changes and empty values, writes nothing while one is refused, writes a French log next to the edits file |
 | `sort` | Sort all `.json` keys alphabetically in-place |
 
 ### Examples

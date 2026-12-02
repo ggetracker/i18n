@@ -1,0 +1,125 @@
+{
+  "en": {
+    "terms": [
+      { "avoid": "\\blooting\\b", "use": "Loot / Loot points" },
+      { "avoid": "\\btowards\\b", "use": "toward (US spelling)" },
+      { "avoid": "\\bPer (hour|day)\\b", "use": "Hourly / Daily" }
+    ]
+  },
+  "ar": {
+    "terms": [
+      { "avoid": "السيرفر", "use": "خادم" }
+    ]
+  },
+  "bg": {
+    "register": { "avoid": "\\b(теб\\w*|тво[йяеи]\\w*)\\b", "use": "вие (formal plural)" },
+    "terms": [
+      { "avoid": "алианс", "use": "Съюз" },
+      { "avoid": "точки грабеж", "use": "Точки за плячка" }
+    ]
+  },
+  "cs": {
+    "register": { "avoid": "\\b(ty|tebe|tobě|tebou|tvůj|tvoj\\w*|tvé\\w*|tvá)\\b", "use": "vykání (vy)" },
+    "terms": []
+  },
+  "de": {
+    "register": { "avoid": "\\b(Sie|Ihnen|Ihre[mnrs]?)\\b", "use": "du", "case": true },
+    "terms": [
+      { "avoid": "Sturmfestung", "use": "Sturmfeste / Sturmfesten" },
+      { "avoid": "Ressourceninsel", "use": "Rohstoffinsel" },
+      { "avoid": "\\bLabore\\b", "use": "Laboratorien" },
+      { "avoid": "Hauptschloss", "use": "Hauptburg" },
+      { "avoid": "Schl[oö]ss", "use": "Burg" },
+      { "avoid": "Ereignis", "use": "Event" },
+      { "avoid": "Abklingzeit", "use": "Cooldown" },
+      { "avoid": "Unterdivision", "use": "Unterteilung" },
+      { "avoid": "Äußere[sn]? Reich", "use": "Außenwelten" },
+      { "avoid": "Plünderung", "use": "Beute" },
+      { "avoid": "Beutepunkt", "use": "Beute-Punkte" },
+      { "avoid": "\\bStufe\\b", "use": "Level for a player's level (buildings keep Stufe)" }
+    ]
+  },
+  "el": {
+    "register": { "avoid": "\\b(εσείς|σας)\\b", "use": "εσύ" },
+    "terms": [
+      { "avoid": "λαφύρων", "use": "Βαθμοί λεηλασίας (loot points)" },
+      { "avoid": "Υδρόμελο", "use": "Υδρόμελι" },
+      { "avoid": "φρούρι", "use": "οχυρό (storm fort)" },
+      { "avoid": "εκδηλώσ|Εκδήλωσ", "use": "Γεγονότα (events)" }
+    ]
+  },
+  "es": {
+    "register": { "avoid": "\\b(usted|ustedes|vosotros|vuestr\\w*)\\b", "use": "tú" },
+    "terms": [
+      { "avoid": "Reinos Exteriores", "use": "Reinos lejanos" },
+      { "avoid": "fortaleza", "use": "Fuerte de Tormenta (storm fort)" },
+      { "avoid": "puntos de botín", "use": "Puntos de saqueo" }
+    ]
+  },
+  "hu": {
+    "register": { "avoid": "\\b(Ön|Önök|Önnek|Önt|Öné\\w*|Önök\\w*)\\b", "use": "te", "case": true },
+    "terms": [
+      { "avoid": "zsákmánypont", "use": "Fosztogatási pont" },
+      { "avoid": "nyersanyagsziget", "use": "Erőforrás-sziget" },
+      { "avoid": "alcsoport", "use": "Osztály (sub-division)" }
+    ]
+  },
+  "it": {
+    "register": { "avoid": "\\b(Lei|La preghiamo)\\b", "use": "tu", "case": true },
+    "terms": [
+      { "avoid": "alleanz", "use": "Coalizione" }
+    ]
+  },
+  "nl": {
+    "register": { "avoid": "\\b([uU]|uw|Uw)\\b", "use": "je / jij", "case": true },
+    "terms": [
+      { "avoid": "alliantie", "use": "Bondgenootschap / BG" },
+      { "avoid": "\\b(bg|BGs)\\b", "use": "BG / BG's", "case": true },
+      { "avoid": "evenement", "use": "Event" },
+      { "avoid": "\\bduif", "use": "Bescherming" },
+      { "avoid": "grondstoffeneiland", "use": "Bouwstoffeneiland" },
+      { "avoid": "\\bMede\\b", "use": "Honingwijn" }
+    ]
+  },
+  "pl": {
+    "register": { "avoid": "\\b(Pan|Pani|Państwo|Pana|Panu)\\b", "use": "ty", "case": true },
+    "terms": [
+      { "avoid": "potęg", "use": "moc" }
+    ]
+  },
+  "pt": {
+    "register": { "avoid": "\\b(teu|tua|teus|tuas|contigo|vós)\\b", "use": "você (Brazilian Portuguese)" },
+    "terms": [
+      { "avoid": "ecrã|noutr|Bónus|registad|Contacte-nos|\\bEstá a \\w+r\\b", "use": "Brazilian Portuguese forms (tela, em outro, Bônus, registrad, Entre em contato, está ...ndo)" }
+    ]
+  },
+  "ro": {
+    "register": { "avoid": "dumneavoastră|vă rugăm|nu ezitați", "use": "tu" },
+    "terms": [
+      { "avoid": "\\bjaf\\b", "use": "Pradă" },
+      { "avoid": "Tărâmuri", "use": "Ținuturile Exterioare" },
+      { "avoid": "\\bhran", "use": "Alimente" },
+      { "avoid": "fortăreaț", "use": "Fortul Furtunii (storm fort)" },
+      { "avoid": "\\bde resurse\\b", "use": "Insulă cu resurse" }
+    ]
+  },
+  "ru": {
+    "register": { "avoid": "\\b(вы|вас|вам|вами|ваш\\w*)\\b", "use": "ты" },
+    "terms": [
+      { "avoid": "очк\\w* (трофеев|добычи)", "use": "Грабительские очки" },
+      { "avoid": "крепост", "use": "Форт ураганов (storm fort)" }
+    ]
+  },
+  "tr": {
+    "register": { "avoid": "\\b(siz|sizin|size|sizi|sizinle)\\b", "use": "sen" },
+    "terms": [
+      { "avoid": "Bal likörü", "use": "Bal şarabı" },
+      { "avoid": "Bira fabrikası", "use": "Bal şarabı evi" },
+      { "avoid": "Dış Diyarlar", "use": "Dış Krallıklar" },
+      { "avoid": "Kürsü", "use": "Podyum" },
+      { "avoid": "inşaat eşyaları", "use": "inşa ögeleri" },
+      { "avoid": "edisyon", "use": "etkinlik" },
+      { "avoid": "\\bhisar", "use": "Fırtına kalesi (storm fort)" }
+    ]
+  }
+}
