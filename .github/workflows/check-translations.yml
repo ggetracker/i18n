@@ -30,7 +30,7 @@ jobs:
       - name: Check modified translation files
         run: |
           echo "Getting modified JSON files..."
-          MODIFIED=$(git diff --name-only upstream/${{ github.base_ref }} | grep '\.json$' | grep -v '^fr\.json$' || true)
+          MODIFIED=$(git diff --name-only upstream/${{ github.base_ref }} | grep -E '^[^/]+\.json$' | grep -v '^fr\.json$' || true)
 
           if [ -z "$MODIFIED" ]; then
             echo "No modified translation files to check."
